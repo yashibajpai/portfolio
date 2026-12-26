@@ -1,22 +1,41 @@
-## Development
+# Personal Portfolio Development Guidelines
 
-When starting the dev server, use background mode:
+## Technology Stack
 
-```
-astro dev --background
-```
+- Astro
+- TypeScript with strict typing
+- Semantic HTML5
+- Vanilla CSS
+- GitHub for version control
+- Vercel for deployment
 
-Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
+## Coding Standards
 
-## Documentation
+- Use reusable Astro components.
+- Keep portfolio content in TypeScript data files.
+- Use descriptive variable and function names.
+- Write concise lowercase comments when necessary.
+- Avoid unnecessary dependencies.
+- Do not introduce React or Tailwind without approval.
+- Keep code readable and maintainable.
+- Avoid using the any type.
 
-Full documentation: https://docs.astro.build
+## Design Standards
 
-Consult these guides before working on related tasks:
+- Use responsive, mobile-first layouts.
+- Maintain consistent spacing and typography.
+- Define global design variables in global.css.
+- Use accessible semantic HTML.
+- Support reduced-motion preferences.
+- Prioritize performance and accessibility.
+- Preserve the existing visual design unless asked.
 
-- [Adding pages, dynamic routes, or middleware](https://docs.astro.build/en/guides/routing/)
-- [Working with Astro components](https://docs.astro.build/en/basics/astro-components/)
-- [Using React, Vue, Svelte, or other framework components](https://docs.astro.build/en/guides/framework-components/)
-- [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
-- [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
-- [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+## Development Workflow
+
+- Explain significant architectural decisions.
+- Only modify files relevant to the requested task.
+- Do not invent personal information or experience.
+- Run npm run build after implementation.
+- Run npm run check when available.
+- Explain any errors and how they were resolved.
+- Do not commit, push or deploy without permission.
