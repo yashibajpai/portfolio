@@ -1,0 +1,25 @@
+:root {
+  --spacing: 1rem;
+  --content-width: 70rem;
+}
+
+body {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: var(--spacing);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+section {
+  margin-block: calc(2 * var(--spacing));
+}
+
+.skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

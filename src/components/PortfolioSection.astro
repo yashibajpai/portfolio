@@ -1,0 +1,15 @@
+---
+import type { PortfolioSection } from '../data/sections';
+
+type Props = PortfolioSection;
+
+const { id, title, items } = Astro.props;
+const headingId = `${id}-title`;
+---
+
+<section id={id} aria-labelledby={headingId}>
+  <h2 id={headingId}>{title}</h2>
+  <slot>
+    {items.map((item) => <p>{item}</p>)}
+  </slot>
+</section>

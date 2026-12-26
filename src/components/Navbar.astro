@@ -1,0 +1,30 @@
+---
+import { sections } from '../data/sections';
+---
+
+<header>
+  <nav aria-label="Primary" data-navigation>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      {sections.map(({ id, title }) => (
+        <li><a href={`#${id}`}>{title}</a></li>
+      ))}
+    </ul>
+  </nav>
+</header>
+
+<script src="../scripts/navigation.ts"></script>
+
+<style>
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing);
+    list-style: none;
+    padding: 0;
+  }
+
+  [aria-current] {
+    font-weight: bold;
+  }
+</style>
