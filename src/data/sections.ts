@@ -71,4 +71,24 @@ export const sections: PortfolioSection[] = [
       "I built an interactive website using Flask to present my findings, visualizations, and model performance in an accessible format.",
     ],
   },
+  {
+    id: "skills",
+    title: "Skills",
+    items: [
+      "Languages · Python, Java, JavaScript, HTML, CSS, C++, SQL, MQL",
+      "Data and machine learning · NumPy, pandas, TensorFlow, PyTorch",
+      "Web development and databases · React, Node.js, Express.js, Flask, MongoDB, MySQL",
+      "Tools · Git, Claude Code, GitHub Copilot, Kali Linux, Postman, Wireshark",
+      "Data Analytics Certificate · County College of Morris, May 2025",
+    ],
+  },
+  {
+    id: "contact",
+    title: "Contact",
+    items: [
+      "yashi.bajpai@gmail.com",
+      "https://www.linkedin.com/in/yashi-bajpai/",
+      "https://github.com/yashibajpai",
+    ],
+  },
 ];
