@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400">
+<defs><radialGradient id="sky"><stop stop-color="#74489b"/><stop offset="1" stop-color="#261437"/></radialGradient><marker id="point" markerWidth="12" markerHeight="12" refX="6" refY="6"><circle cx="6" cy="6" r="4" fill="#fcf9fd"/></marker></defs>
+<rect width="500" height="400" fill="url(#sky)"/>
+<g fill="none" stroke="#c5afe8" marker-mid="url(#point)"><path d="M-10 60 80 150 134 38 195 244 80 150 100 315 195 244 262 98 134 38 80 150 262 98 360 260 423 123 262 98 316 32 423 123 475 235 360 260 402 360 475 235 520 95M0 370 100 315 211 348 195 244 360 260 211 348 402 360 530 322M0 225 80 150 0 0"/><path fill="#edcbd540" stroke="#ffdf9f" stroke-width="2" d="M195 244 262 98 360 260 195 244"/></g></svg>

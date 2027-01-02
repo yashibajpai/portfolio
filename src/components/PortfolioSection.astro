@@ -5,13 +5,59 @@ type Props = PortfolioSection;
 
 const { id, title, items } = Astro.props;
 const headingId = `${id}-title`;
+const timeline = ["education", "experience", "research"].includes(id);
+const projects = id === "projects";
+const groups: string[][] = [];
+if (timeline || projects) {
+  for (const [index, item] of items.entries()) {
+    if (index === 0 || (projects ? items[index - 1]?.startsWith("https://") : item.includes(" · ")))
+      groups.push([]);
+    groups[groups.length - 1].push(item);
+  }
+}
 ---
 
-<section id={id} aria-labelledby={headingId}>
-  <h2 id={headingId}>{title}</h2>
-  <slot>
-    {items.map((item) => (
-      <p>{item}</p>
-    ))}
-  </slot>
+<section id={id} class:list={["chapter", { timeline }]} aria-labelledby={headingId}>
+  <div>
+    <h2 id={headingId}>{title}</h2>
+    {id === "about" && (
+      <div class="arch" aria-hidden="true">
+        <span class="butterfly"></span>
+      </div>
+    )}
+  </div>
+  <div>
+    <slot>
+      {groups.length
+        ? groups.map(([heading, ...paragraphs], index) => {
+            const [name, date] = heading.split(" · ");
+            return (
+              <article>
+                {projects && (
+                  <div class="preview">
+                    <img loading="lazy" alt="" src={index === 0 ? "/graph.svg" : "/beauty.svg"} />
+                  </div>
+                )}
+                <div>
+                  <h3>
+                    {name}
+                    {date && <small> · {date}</small>}
+                  </h3>
+                  {projects && <small>{index === 0 ? "Python / PyTorch" : "Flask"}</small>}
+                  {paragraphs.map((text) => (
+                    <p>{text.startsWith("https://") ? <a href={text}>{text}</a> : text}</p>
+                  ))}
+                </div>
+              </article>
+            );
+          })
+        : items.map((item) =>
+            id === "contact" ? (
+              <a href={item.startsWith("https://") ? item : `mailto:${item}`}>{item}</a>
+            ) : (
+              <p>{item}</p>
+            ),
+          )}
+    </slot>
+  </div>
 </section>

@@ -3,6 +3,26 @@ import { profile } from "../data/profile";
 ---
 
 <section id="hero" aria-labelledby="hero-title">
-  <h1 id="hero-title">{profile.name}</h1>
+  <picture>
+    <source media="(max-aspect-ratio: 1/1)" srcset="/vertical.webp" />
+    <img src="/garden.webp" alt="" fetchpriority="high" />
+  </picture>
+  <div class="lights" aria-hidden="true">
+    {Array.from({ length: 24 }, (_, index) => (
+      <i
+        style={`left:${(index * 37) % 99}%;top:${(index * 23) % 98}%;animation-delay:-${index * 0.71}s`}
+      />
+    ))}
+  </div>
+  <h1 id="hero-title">
+    {profile.name}
+    <span class="butterfly" aria-hidden="true"></span>
+  </h1>
   <p>{profile.introduction}</p>
+  <a class="down" href="#about" aria-label="Scroll to About">
+    <svg width="24" height="34" viewBox="0 0 24 34" stroke="currentColor" fill="none">
+      <path d="M12 2v29m-8-9 8 9 8-9" />
+    </svg>
+  </a>
 </section>
+<span class="butterfly traveler" aria-hidden="true"></span>

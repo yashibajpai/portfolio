@@ -3,7 +3,13 @@ import { sections } from "../data/sections";
 ---
 
 <header>
-  <nav aria-label="Primary" data-navigation>
+  <a class="signature" href="#hero" aria-label="Yashi Bajpai home">
+    YB
+  </a>
+  <button id="menu" aria-expanded="false" aria-controls="navigation">
+    Menu
+  </button>
+  <nav id="navigation" aria-label="Primary" data-navigation>
     <ul>
       <li>
         <a href="#hero">Home</a>
@@ -15,20 +21,24 @@ import { sections } from "../data/sections";
       ))}
     </ul>
   </nav>
+  <button id="theme" aria-label="Twilight Garden">
+    <svg
+      width="21"
+      height="21"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.5"
+      aria-hidden="true"
+    >
+      <path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11ZM17 2v8m-4-4h8" />
+      <g>
+        <circle cx="12" cy="12" r="5" />
+        <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" />
+      </g>
+    </svg>
+    <span>Twilight Garden</span>
+  </button>
 </header>
 
 <script src="../scripts/navigation.ts"></script>
-
-<style>
-  ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--spacing);
-    list-style: none;
-    padding: 0;
-  }
-
-  [aria-current] {
-    font-weight: bold;
-  }
-</style>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 84">
+<defs><radialGradient id="silk" cx="85%" cy="58%" r="75%"><stop stop-color="#351449"/><stop offset=".32" stop-color="#8750dc"/><stop offset=".66" stop-color="#d7adff"/><stop offset=".85" stop-color="#7642bc"/><stop offset="1" stop-color="#321449"/></radialGradient></defs>
+<g stroke="#311447" fill="url(#silk)"><path stroke-width="3" d="M48 48Q41 21 6 3Q-2 7 7 34Q6 44 19 47C4 56 16 72 23 71L21 81L28 72Q43 79 48 48Z"/><path fill="none" stroke-width=".8" d="M7 5Q23 36 48 48L7 31M12 16L5 21M48 48L16 45M48 48L13 57M48 48L19 68M48 48L30 72M48 48L40 68M14 61Q29 58 41 65M10 39Q22 36 27 19M49 47Q49 25 40 19"/></g>
+<path stroke="#fff4d2" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 6" fill="none" d="M6 10Q6 42 16 42M16 59Q23 75 39 67"/></svg>
