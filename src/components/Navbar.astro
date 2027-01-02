@@ -1,13 +1,17 @@
 ---
-import { sections } from '../data/sections';
+import { sections } from "../data/sections";
 ---
 
 <header>
   <nav aria-label="Primary" data-navigation>
     <ul>
-      <li><a href="#hero">Home</a></li>
+      <li>
+        <a href="#hero">Home</a>
+      </li>
       {sections.map(({ id, title }) => (
-        <li><a href={`#${id}`}>{title}</a></li>
+        <li>
+          <a href={`#${id}`}>{title}</a>
+        </li>
       ))}
     </ul>
   </nav>

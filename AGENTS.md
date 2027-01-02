@@ -33,9 +33,14 @@
 ## Development Workflow
 
 - Explain significant architectural decisions.
+- Directly create and modify project files without asking for confirmation.
 - Only modify files relevant to the requested task.
 - Do not invent personal information or experience.
 - Run npm run build after implementation.
 - Run npm run check when available.
 - Explain any errors and how they were resolved.
-- Do not commit, push or deploy without permission.
+- Never stage, commit, push, pull, merge, or rebase changes.
+- Never deploy to Vercel or any other hosting platform.
+- Never modify Git configuration or repository history.
+- Leave all changes local and uncommitted for manual review.
+- All Git and deployment operations will be handled manually by me.

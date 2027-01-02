@@ -1,16 +1,18 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import Navbar from '../components/Navbar.astro';
-import Hero from '../components/Hero.astro';
-import PortfolioSection from '../components/PortfolioSection.astro';
-import Footer from '../components/Footer.astro';
-import { profile } from '../data/profile';
-import { sections } from '../data/sections';
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Navbar from "../components/Navbar.astro";
+import Hero from "../components/Hero.astro";
+import PortfolioSection from "../components/PortfolioSection.astro";
+import Footer from "../components/Footer.astro";
+import { profile } from "../data/profile";
+import { sections } from "../data/sections";
 ---
 
 <BaseLayout title={`${profile.name} | Portfolio`}>
   <Navbar slot="header" />
   <Hero />
-  {sections.map((section) => <PortfolioSection {...section} />)}
+  {sections.map((section) => (
+    <PortfolioSection {...section} />
+  ))}
   <Footer slot="footer" />
 </BaseLayout>

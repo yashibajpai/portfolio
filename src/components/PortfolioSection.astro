@@ -1,5 +1,5 @@
 ---
-import type { PortfolioSection } from '../data/sections';
+import type { PortfolioSection } from "../data/sections";
 
 type Props = PortfolioSection;
 
@@ -10,6 +10,8 @@ const headingId = `${id}-title`;
 <section id={id} aria-labelledby={headingId}>
   <h2 id={headingId}>{title}</h2>
   <slot>
-    {items.map((item) => <p>{item}</p>)}
+    {items.map((item) => (
+      <p>{item}</p>
+    ))}
   </slot>
 </section>
