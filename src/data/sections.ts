@@ -20,7 +20,7 @@ export const sections: PortfolioSection[] = [
     title: "Education",
     items: [
       "B.S. in Computer Science at Virginia Tech, Blacksburg, VA · Expected May 2029",
-      "My honors include the Honors College at Virginia Tech and the Calhoun ’79 Honors Scholarship.",
+      "Honors: Honors College at Virginia Tech, Calhoun ’79 Honors Scholarship.",
       "My coursework includes software design, data structures, computer organization, calculus, linear algebra, and discrete mathematics.",
     ],
   },
